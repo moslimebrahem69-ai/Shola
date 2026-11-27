@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+html { -webkit-tap-highlight-color: transparent; }
+body { background: #14110F; color: #F6EFE7; font-family: var(--font-body), system-ui, sans-serif; overscroll-behavior-y: none; }
+h1, h2, h3, .font-display { font-family: var(--font-display), system-ui, sans-serif; }
+:focus-visible { outline: 2px solid #FF6A1A; outline-offset: 2px; }
+.card { background: #1E1A17; border: 1px solid #332C27; border-radius: 20px; }
+.input { width: 100%; background: #14110F; border: 1px solid #332C27; border-radius: 12px; padding: 0.7rem 0.9rem; font-size: 16px; color: inherit; }
+.input:focus { outline: 2px solid #FF6A1A; border-color: transparent; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.4rem; border-radius: 12px; padding: 0.7rem 1.1rem; font-weight: 700; transition: transform 0.1s, background 0.15s; }
+.btn:active { transform: scale(0.97); }
+.btn:disabled { opacity: 0.5; }
+.btn-ember { background: #FF6A1A; color: #14110F; }
+.btn-ember:hover { background: #ff7f3a; }
+.btn-ghost { background: #1E1A17; border: 1px solid #332C27; }
+.btn-ghost:hover { background: #2a2420; }
+.scroll-x { overflow-x: auto; scrollbar-width: none; }
+.scroll-x::-webkit-scrollbar { display: none; }
+@keyframes pop { from { transform: translateY(-12px); opacity: 0; } to { transform: none; opacity: 1; } }
+.pop { animation: pop 0.25s ease-out; }
